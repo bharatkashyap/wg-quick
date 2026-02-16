@@ -1,5 +1,7 @@
 # WGQuick
 
+![App Screenshot](image.png)
+
 A simple macOS menu bar application to easily toggle WireGuard connections both locally and on a remote server simultaneously.
 
 ## How it works
